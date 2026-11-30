@@ -48,7 +48,8 @@ Season your dish as you go. You added onions? Add some salt! It is very benefici
 
 
 ### Garnish 
-- CILANTRO (if you can find it :( ) 
+- CILANTRO (if you can find it :( )
+- 0.5-1 teaspoon of ghee
 
 
 ## Method
@@ -69,7 +70,7 @@ Do steps 1 and 2 concurrently; have the spice blend ready before step 2.4.
   4. Add three-fourths of the ground spice blend from your blender to your pot. Stir everything together and cook for a couple of minutes.
   5. Turn the heat on high, and when convinced that your pan is hot, add the chicken in along with 1 teaspoon of salt and stir the pot such that the chicken can sear at the bottom of the pot. Cook this for 10-20 minutes until the meat is about 80-90% cooked. 
   6. Add the leftover spice mix, 1 tablespoon of lime juice and the jaggery/brown sugar/honey/sugar that you have. Cook for a couple more minutes until the meat is fully cooked. 
-  7. Finish with cilantro. (Add up to 1 more tablespoon of lime juice here if your dish is too spicy, but be careful to not overpower the rest of the dish with lime.) 
+  7. Finish with cilantro and a little bit of ghee. (Add up to 1 more tablespoon of lime juice here if your dish is too spicy, but be careful to not overpower the rest of the dish with lime. Add some more) 
 
 
 
