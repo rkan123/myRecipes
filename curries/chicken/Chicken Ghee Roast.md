@@ -56,14 +56,14 @@ Season your dish as you go. You added onions? Add some salt! It is very benefici
 
 Do steps 1 and 2 concurrently; have the spice blend ready before step 2.4. 
 
-*1. Dry roast and grind spices:* 
+**1. Dry roast and grind spices:** 
 1. Take all the dry spices from the spice blend section of the ingredients (everything except the tamarind and ginger garlic paste) and drop them into a cold pan. Turn the heat to medium-low. Dry roast the spices in the pan until they turn slightly brown. Be very careful not to burn them. 
 2. Transfer them into a blender/mixer/mortar, add the ginger garlic paste and tamarind, and grind everything down. Aim for a coarse blend. (Add some water if your blender can't blend spices.) If you're using a tamarind ball with seeds, remove them before blending. 
 
 
 
 
-*2. Prepare the curry base:* 
+**2. Prepare the curry:** 
   1. Add oil and ghee into your pot (with the heat on medium) and heat until shimmering. Then add the cumin seeds, curry leaves and slit green chillies. They will splatter in the oil, so be careful. 
   2. Add your finely diced onions (this also helps keep the spices from burning) along with 1 teaspoon of salt. Fry them until they are super soft and gummy. The more you caramelize them the better, but I stop when they are slightly golden brown. 
   3. Add a tablespoon of ginger garlic paste. Cook for a couple of minutes until the raw aroma disappears. 
