@@ -17,7 +17,7 @@ All ovens and stoves are a bit different, so treat the times as a guide and trus
 
 ### the apples
 
-- 6-7 pink lady apples (you want 12-14 halves)
+- 6-9  apples (you want 12-18 halves)  ( or enough to tightly pack the pan)
 
 ### the tart
 
