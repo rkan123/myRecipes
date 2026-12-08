@@ -3,7 +3,7 @@
 ## notes
 
 video reference: https://www.youtube.com/watch?v=P6YvEomCDsk 
-( he has amount of ingredients wrong here. there is no way the little knob of butter he specifies in the comments is enough for the size oft he pan and the number of apples used here). There is a corrected recipe in the comments that this recipe card follows) 
+( he has quantities for ingredients wrong here. there is no way the little knob of butter he specifies in the comments is enough for the size oft he pan and the number of apples used here). There is a corrected recipe in the comments that this recipe card follows) 
 
 This one is all about getting water out of your apples. Apples hold a lot of moisture, and if it ends up in your pan, you get a thin caramel and soggy pastry. So we dry them first. You are NOT trying to cook them here, just dry them. The time depends on the size and type of apple, so keep an eye on them.
 
