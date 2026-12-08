@@ -4,9 +4,9 @@
 
 This one is all about getting water out of your apples. Apples hold a lot of moisture, and if it ends up in your pan, you get a thin caramel and soggy pastry. So we dry them first. You are NOT trying to cook them here, just dry them. The time depends on the size and type of apple, so keep an eye on them.
 
-I use pink lady apples because they hold their shape. Softer apples can turn to mush on you.
+use golden delicious/granny smith/pink lady apples because they hold their shape. Softer apples can turn to mush on you.
 
-Use salted butter. If you only have unsalted butter, that's totally fine, just add a pinch of fleur de sel.
+Use salted butter. If you only have unsalted butter, that's totally fine, just add a pinch of salt.
 
 All ovens and stoves are a bit different, so treat the times as a guide and trust your eyes. You are looking for cooked pastry, soft apples and a nice caramel color.
 
